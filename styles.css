@@ -1,3 +1,922 @@
-:root{--ink:#111;--muted:#454545;--line:#222;--paper:rgba(255,255,255,.76);--r:8px;--ease:cubic-bezier(.22,1,.36,1);--font:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}body{margin:0;min-height:100vh;color:var(--ink);font:400 16px/1.6 var(--font);background:#82cee9}.sky{position:fixed;inset:0;z-index:-1;background:#75cbed url('assets/sky-cargo-pixel-art.png') center top/cover no-repeat}.site-shell{width:min(100%,1100px);margin:auto;padding:8px 18px;display:grid;gap:6px}.site-header,.hero,.work-section,.about-section,.contact-section,.site-footer{width:100%;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);backdrop-filter:blur(2px);transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s var(--ease)}.site-header{height:52px;position:sticky;top:6px;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:rgba(255,255,255,.82)}.brand{display:flex;flex-direction:column;text-decoration:none;color:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase}.brand:after{content:'IACS-26-27 / WEB-DESIGN-1';font:9px ui-monospace,monospace;font-weight:400;color:var(--muted)}.site-nav{display:flex;align-items:center;gap:20px}.site-nav a{font-size:12px;text-decoration:none;font-weight:500}.site-nav:after{content:'STUDENT PORTFOLIO';border:1px solid #888;border-radius:99px;padding:3px 8px;font:9px ui-monospace,monospace}.theme-toggle{font:11px ui-monospace,monospace;background:transparent;color:inherit;border:1px solid #888;border-radius:6px;padding:6px 9px;cursor:pointer}.nav-toggle{display:none}a{color:inherit}.hero{padding:16px 20px}.hero .eyebrow,.hero h1{display:none}.hero:before{content:'Web Design 1 Portfolio';display:block;font-size:clamp(2rem,4vw,3rem);font-weight:650;line-height:1.1;letter-spacing:-.035em}.hero:after{content:'Srikruth Karra  •  Class of 2026–2027  •  IACS Web Design 1';display:block;font:12px ui-monospace,monospace;color:var(--muted)}.hero-copy{font-size:14px;margin:8px 0 12px;max-width:62ch}.button{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--ink);border-radius:6px;text-decoration:none;font:500 13px var(--font);cursor:pointer}.button-dark{background:#111;color:white}.hero .button:after{content:'GitHub Repo';background:#fff;color:#111;padding:8px 12px;border:1px solid #111;border-radius:6px;margin-left:5px}.work-section{padding:12px 14px}.section-heading{display:none}.filters{display:flex;gap:7px;margin:0 0 12px;flex-wrap:wrap}.filter{border:1px solid var(--line);border-radius:6px;background:rgba(255,255,255,.88);padding:7px 11px;font:12px var(--font);cursor:pointer;color:var(--ink)}.filter.active{background:#171717;color:#fff}.filter span{display:none}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.project-card{width:100%;text-align:left;font:inherit;color:inherit;background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:7px;padding:11px 12px;min-height:112px;display:flex;align-items:flex-start;flex-direction:column;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s var(--ease);animation:rise .3s var(--ease) both}.project-card-title{font-size:15px;font-weight:650;line-height:1.3;margin-bottom:5px}.project-card-summary{font-size:12px;line-height:1.45;margin-bottom:8px}.tag-row{display:flex;gap:5px;margin-top:auto}.tag{font:9px ui-monospace,monospace;border:1px solid #aaa;border-radius:3px;padding:2px 5px}.skeleton{height:112px;border:1px solid #aaa;border-radius:7px;background:linear-gradient(90deg,#eee 25%,#fafafa 50%,#eee 75%);background-size:200% 100%;animation:shine 1.2s linear infinite}.about-section{width:min(100%,760px);padding:14px 16px}.about-section h2,.contact-section h2{font-size:25px;line-height:1.2;margin:5px 0 9px}.about-section>p:not(.eyebrow),.contact-section>div>p:not(.eyebrow){font-size:14px;color:var(--muted);max-width:65ch}.eyebrow{font:11px ui-monospace,monospace;color:var(--muted);margin:0 0 7px}.text-link{font-size:12px;font-weight:550;text-underline-offset:3px}.contact-section{padding:14px 16px;width:min(100%,860px);display:grid;grid-template-columns:.8fr 1.2fr;gap:18px}.contact-section h2{margin-top:4px}form{display:grid;gap:6px}label{font-size:12px;font-weight:550}input,textarea{font:14px var(--font);padding:8px 10px;border:1px solid #888;border-radius:6px;background:rgba(255,255,255,.9);color:var(--ink);margin-bottom:4px}textarea{resize:vertical}.form-status{font-size:12px;min-height:1.2em;margin:0}.site-footer{padding:9px 16px;font:9px ui-monospace,monospace;color:var(--muted)}.site-footer span:first-child,.site-footer a{display:none}.site-footer:before{content:'IACS-26-27/web-design-1-portfolio-sricreate67  —  Built with semantic HTML, CSS, and Vanilla JavaScript. No fluff.'}.project-modal{width:min(560px,calc(100% - 28px));max-height:85vh;overflow:auto;border:1px solid var(--ink);border-radius:8px;padding:24px;background:#fff;color:#111}.project-modal::backdrop{background:rgba(9,19,25,.55)}.modal-close{position:absolute;right:10px;top:5px;background:none;border:0;font-size:25px;cursor:pointer}.modal-title{font-size:24px;margin:3px 0 8px}.modal-summary{font-size:14px;color:#444}.modal-facts{display:grid;gap:10px;margin:16px 0}.modal-facts>div{border:1px solid #ddd;border-radius:6px;padding:9px 11px}.modal-facts dt{font-weight:650;font-size:12px;margin-bottom:3px}.modal-facts dd{font-size:13px;color:#454545;margin:0}.modal-actions{display:flex;gap:18px;flex-wrap:wrap}.scroll-driver{position:fixed;right:14px;top:80px;width:50px;height:50px;z-index:4;pointer-events:none;transition:top .22s linear;overflow:visible}.scroll-driver-image{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}.scroll-driver:after{content:"";position:absolute;left:19px;top:-15px;width:12px;height:18px;transform:rotate(180deg);background:linear-gradient(180deg,transparent,rgba(255,100,35,.6),rgba(255,199,95,.95));clip-path:polygon(30% 0,70% 0,100% 55%,70% 100%,30% 100%,0 55%);animation:exhaust .22s steps(2,end) infinite}.aircraft-light{position:absolute;width:6px;height:6px;border-radius:50%;opacity:0;z-index:1}.aircraft-light.red{top:35%;left:74%;background:#ff3945;color:#ff3945}.aircraft-light.white{top:33%;left:77%;background:#fff;color:#fff}.aircraft-light.green{top:37%;left:79%;background:#39ff8b;color:#39ff8b}body.dark-mode{color:#f0f0ed;background:#101920}body.dark-mode .sky{filter:brightness(.38) saturate(.75)}body.dark-mode .site-header,body.dark-mode .hero,body.dark-mode .work-section,body.dark-mode .about-section,body.dark-mode .contact-section,body.dark-mode .site-footer{background:rgba(18,27,33,.78);border-color:#81939d}body.dark-mode .project-card{background:rgba(23,34,42,.88);border-color:#71828c;color:#f0f0ed}body.dark-mode .project-card-summary,body.dark-mode .about-section>p:not(.eyebrow),body.dark-mode .contact-section>div>p:not(.eyebrow){color:#c1cbd0}body.dark-mode .filter{background:#19242b;color:#eee;border-color:#6d7e87}body.dark-mode .filter.active{background:#e3eef2;color:#111}body.dark-mode .button-dark{background:#f3f5f6;color:#111;border-color:#f3f5f6}body.dark-mode .hero .button-dark:after{background:#182229;color:#f3f5f6;border-color:#aab9c1}body.dark-mode input,body.dark-mode textarea{background:#182229;color:#eee;border-color:#71828c}body.dark-mode .aircraft-light{opacity:1;box-shadow:0 0 8px 3px currentColor;animation:beacon 1.2s steps(2,end) infinite}body.dark-mode .scroll-driver-image{filter:drop-shadow(0 0 4px #ffea83)}body.dark-mode .project-modal{background:#182229;color:#f0f0ed;border-color:#9aaeb8}body.dark-mode .modal-summary,body.dark-mode .modal-facts dd{color:#c5d0d5}body.dark-mode .modal-facts>div{border-color:#52636c}.site-header:hover,.hero:hover,.work-section:hover,.about-section:hover,.contact-section:hover,.site-footer:hover,.project-card:hover{transform:translateY(-2px);box-shadow:3px 4px rgba(0,0,0,.18)}@keyframes rise{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}@keyframes shine{to{background-position:-200% 0}}@keyframes exhaust{50%{opacity:.25;transform:rotate(180deg) scale(.7) translateY(3px)}}@keyframes beacon{50%{opacity:.35}}@media(max-width:680px){.site-shell{padding:6px 8px;gap:5px}.site-header{padding:0 10px}.site-nav{gap:10px}.site-nav:after{display:none}.hero,.work-section,.about-section,.contact-section{padding:12px}.project-grid{grid-template-columns:1fr}.contact-section{grid-template-columns:1fr;gap:10px}.scroll-driver{right:5px;width:42px;height:42px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-.citation-hero:before{content:'Citations';display:block;font-size:clamp(2rem,4vw,3rem);font-weight:650;line-height:1.1;letter-spacing:-.035em}.citation-hero:after{content:none}.citation-hero h1{display:none}.citation-list h2{font-size:18px;margin:0 0 8px}.citation-list ul{margin:0;padding-left:20px}.citation-list li{margin:6px 0;font-size:14px}.citation-list a{font-weight:550;text-underline-offset:3px}.site-footer a[href="citation.html"],.site-footer a[href="index.html"]{display:inline;font:inherit}
-.citation-subheading{margin-top:16px!important}.citation-more{margin:14px 0 0}.citation-more a{font-size:12px;font-weight:600;text-underline-offset:3px}
+:root {
+  --ink: #111;
+  --muted: #454545;
+  --line: #222;
+  --paper: rgba(255, 255, 255, .76);
+  --r: 8px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif
+}
+
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font: 400 16px/1.6 var(--font);
+  background: #82cee9
+}
+
+.sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #75cbed url('assets/sky-cargo-pixel-art.png') center top/cover no-repeat
+}
+
+.site-shell {
+  width: min(100%, 1100px);
+  margin: auto;
+  padding: 8px 18px;
+  display: grid;
+  gap: 6px
+}
+
+.site-header,
+.hero,
+.work-section,
+.about-section,
+.contact-section,
+.site-footer {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--paper);
+  backdrop-filter: blur(2px);
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease), border-color .2s var(--ease)
+}
+
+.site-header {
+  height: 52px;
+  position: sticky;
+  top: 6px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background: rgba(255, 255, 255, .82)
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 700;
+  text-transform: uppercase
+}
+
+.brand:after {
+  content: 'IACS-26-27 / WEB-DESIGN-1';
+  font: 9px ui-monospace, monospace;
+  font-weight: 400;
+  color: var(--muted)
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px
+}
+
+.site-nav a {
+  font-size: 12px;
+  text-decoration: none;
+  font-weight: 500
+}
+
+.site-nav:after {
+  content: 'STUDENT PORTFOLIO';
+  border: 1px solid #888;
+  border-radius: 99px;
+  padding: 3px 8px;
+  font: 9px ui-monospace, monospace
+}
+
+.theme-toggle {
+  font: 11px ui-monospace, monospace;
+  background: transparent;
+  color: inherit;
+  border: 1px solid #888;
+  border-radius: 6px;
+  padding: 6px 9px;
+  cursor: pointer
+}
+
+.nav-toggle {
+  display: none
+}
+
+a {
+  color: inherit
+}
+
+.hero {
+  padding: 16px 20px
+}
+
+.hero .eyebrow,
+.hero h1 {
+  display: none
+}
+
+.hero:before {
+  content: 'Web Design 1 Portfolio';
+  display: block;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -.035em
+}
+
+.hero:after {
+  content: 'Srikruth Karra  •  Class of 2026–2027  •  IACS Web Design 1';
+  display: block;
+  font: 12px ui-monospace, monospace;
+  color: var(--muted)
+}
+
+.hero-copy {
+  font-size: 14px;
+  margin: 8px 0 12px;
+  max-width: 62ch
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  text-decoration: none;
+  font: 500 13px var(--font);
+  cursor: pointer
+}
+
+.button-dark {
+  background: #111;
+  color: white
+}
+
+.hero .button:after {
+  content: 'GitHub Repo';
+  background: #fff;
+  color: #111;
+  padding: 8px 12px;
+  border: 1px solid #111;
+  border-radius: 6px;
+  margin-left: 5px
+}
+
+.work-section {
+  padding: 12px 14px
+}
+
+.section-heading {
+  display: none
+}
+
+.filters {
+  display: flex;
+  gap: 7px;
+  margin: 0 0 12px;
+  flex-wrap: wrap
+}
+
+.filter {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, .88);
+  padding: 7px 11px;
+  font: 12px var(--font);
+  cursor: pointer;
+  color: var(--ink)
+}
+
+.filter.active {
+  background: #171717;
+  color: #fff
+}
+
+.filter span {
+  display: none
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px
+}
+
+.project-card {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: rgba(255, 255, 255, .88);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 11px 12px;
+  min-height: 112px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease), border-color .2s var(--ease);
+  animation: rise .3s var(--ease) both
+}
+
+.project-card-title {
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.3;
+  margin-bottom: 5px
+}
+
+.project-card-summary {
+  font-size: 12px;
+  line-height: 1.45;
+  margin-bottom: 8px
+}
+
+.tag-row {
+  display: flex;
+  gap: 5px;
+  margin-top: auto
+}
+
+.tag {
+  font: 9px ui-monospace, monospace;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  padding: 2px 5px
+}
+
+.skeleton {
+  height: 112px;
+  border: 1px solid #aaa;
+  border-radius: 7px;
+  background: linear-gradient(90deg, #eee 25%, #fafafa 50%, #eee 75%);
+  background-size: 200% 100%;
+  animation: shine 1.2s linear infinite
+}
+
+.about-section {
+  width: min(100%, 760px);
+  padding: 14px 16px
+}
+
+.about-section h2,
+.contact-section h2 {
+  font-size: 25px;
+  line-height: 1.2;
+  margin: 5px 0 9px
+}
+
+.about-section>p:not(.eyebrow),
+.contact-section>div>p:not(.eyebrow) {
+  font-size: 14px;
+  color: var(--muted);
+  max-width: 65ch
+}
+
+.eyebrow {
+  font: 11px ui-monospace, monospace;
+  color: var(--muted);
+  margin: 0 0 7px
+}
+
+.text-link {
+  font-size: 12px;
+  font-weight: 550;
+  text-underline-offset: 3px
+}
+
+.contact-section {
+  padding: 14px 16px;
+  width: min(100%, 860px);
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 18px
+}
+
+.contact-section h2 {
+  margin-top: 4px
+}
+
+form {
+  display: grid;
+  gap: 6px
+}
+
+label {
+  font-size: 12px;
+  font-weight: 550
+}
+
+input,
+textarea {
+  font: 14px var(--font);
+  padding: 8px 10px;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, .9);
+  color: var(--ink);
+  margin-bottom: 4px
+}
+
+textarea {
+  resize: vertical
+}
+
+.form-status {
+  font-size: 12px;
+  min-height: 1.2em;
+  margin: 0
+}
+
+.site-footer {
+  padding: 9px 16px;
+  font: 9px ui-monospace, monospace;
+  color: var(--muted)
+}
+
+.site-footer span:first-child,
+.site-footer a {
+  display: none
+}
+
+.site-footer:before {
+  content: 'IACS-26-27/web-design-1-portfolio-sricreate67  —  Built with semantic HTML, CSS, and Vanilla JavaScript. No fluff.'
+}
+
+.project-modal {
+  width: min(560px, calc(100% - 28px));
+  max-height: 85vh;
+  overflow: auto;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  padding: 24px;
+  background: #fff;
+  color: #111
+}
+
+.project-modal::backdrop {
+  background: rgba(9, 19, 25, .55)
+}
+
+.modal-close {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  background: none;
+  border: 0;
+  font-size: 25px;
+  cursor: pointer
+}
+
+.modal-title {
+  font-size: 24px;
+  margin: 3px 0 8px
+}
+
+.modal-summary {
+  font-size: 14px;
+  color: #444
+}
+
+.modal-facts {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0
+}
+
+.modal-facts>div {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 9px 11px
+}
+
+.modal-facts dt {
+  font-weight: 650;
+  font-size: 12px;
+  margin-bottom: 3px
+}
+
+.modal-facts dd {
+  font-size: 13px;
+  color: #454545;
+  margin: 0
+}
+
+.modal-actions {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap
+}
+
+.scroll-driver {
+  position: fixed;
+  right: 14px;
+  top: 80px;
+  width: 50px;
+  height: 50px;
+  z-index: 4;
+  pointer-events: none;
+  transition: top .22s linear;
+  overflow: visible
+}
+
+.scroll-driver-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated
+}
+
+.scroll-driver:after {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: -15px;
+  width: 12px;
+  height: 18px;
+  transform: rotate(180deg);
+  background: linear-gradient(180deg, transparent, rgba(255, 100, 35, .6), rgba(255, 199, 95, .95));
+  clip-path: polygon(30% 0, 70% 0, 100% 55%, 70% 100%, 30% 100%, 0 55%);
+  animation: exhaust .22s steps(2, end) infinite
+}
+
+.aircraft-light {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  opacity: 0;
+  z-index: 1
+}
+
+.aircraft-light.red {
+  top: 35%;
+  left: 74%;
+  background: #ff3945;
+  color: #ff3945
+}
+
+.aircraft-light.white {
+  top: 33%;
+  left: 77%;
+  background: #fff;
+  color: #fff
+}
+
+.aircraft-light.green {
+  top: 37%;
+  left: 79%;
+  background: #39ff8b;
+  color: #39ff8b
+}
+
+body.dark-mode {
+  color: #f0f0ed;
+  background: #101920
+}
+
+body.dark-mode .sky {
+  filter: brightness(.38) saturate(.75)
+}
+
+body.dark-mode .site-header,
+body.dark-mode .hero,
+body.dark-mode .work-section,
+body.dark-mode .about-section,
+body.dark-mode .contact-section,
+body.dark-mode .site-footer {
+  background: rgba(18, 27, 33, .78);
+  border-color: #81939d
+}
+
+body.dark-mode .project-card {
+  background: rgba(23, 34, 42, .88);
+  border-color: #71828c;
+  color: #f0f0ed
+}
+
+body.dark-mode .project-card-summary,
+body.dark-mode .about-section>p:not(.eyebrow),
+body.dark-mode .contact-section>div>p:not(.eyebrow) {
+  color: #c1cbd0
+}
+
+body.dark-mode .filter {
+  background: #19242b;
+  color: #eee;
+  border-color: #6d7e87
+}
+
+body.dark-mode .filter.active {
+  background: #e3eef2;
+  color: #111
+}
+
+body.dark-mode .button-dark {
+  background: #f3f5f6;
+  color: #111;
+  border-color: #f3f5f6
+}
+
+body.dark-mode .hero .button-dark:after {
+  background: #182229;
+  color: #f3f5f6;
+  border-color: #aab9c1
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background: #182229;
+  color: #eee;
+  border-color: #71828c
+}
+
+body.dark-mode .aircraft-light {
+  opacity: 1;
+  box-shadow: 0 0 8px 3px currentColor;
+  animation: beacon 1.2s steps(2, end) infinite
+}
+
+body.dark-mode .scroll-driver-image {
+  filter: drop-shadow(0 0 4px #ffea83)
+}
+
+body.dark-mode .project-modal {
+  background: #182229;
+  color: #f0f0ed;
+  border-color: #9aaeb8
+}
+
+body.dark-mode .modal-summary,
+body.dark-mode .modal-facts dd {
+  color: #c5d0d5
+}
+
+body.dark-mode .modal-facts>div {
+  border-color: #52636c
+}
+
+.site-header:hover,
+.hero:hover,
+.work-section:hover,
+.about-section:hover,
+.contact-section:hover,
+.site-footer:hover,
+.project-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 3px 4px rgba(0, 0, 0, .18)
+}
+
+@keyframes rise {
+  from {
+    opacity: .5;
+    transform: translateY(4px)
+  }
+
+  to {
+    opacity: 1;
+    transform: none
+  }
+}
+
+@keyframes shine {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes exhaust {
+  50% {
+    opacity: .25;
+    transform: rotate(180deg) scale(.7) translateY(3px)
+  }
+}
+
+@keyframes beacon {
+  50% {
+    opacity: .35
+  }
+}
+
+@media(max-width:680px) {
+  .site-shell {
+    padding: 6px 8px;
+    gap: 5px
+  }
+
+  .site-header {
+    padding: 0 10px
+  }
+
+  .site-nav {
+    gap: 10px
+  }
+
+  .site-nav:after {
+    display: none
+  }
+
+  .hero,
+  .work-section,
+  .about-section,
+  .contact-section {
+    padding: 12px
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr
+  }
+
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 10px
+  }
+
+  .scroll-driver {
+    right: 5px;
+    width: 42px;
+    height: 42px
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important
+  }
+}
+
+.citation-hero:before {
+  content: 'Citations';
+  display: block;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -.035em
+}
+
+.citation-hero:after {
+  content: none
+}
+
+.citation-hero h1 {
+  display: none
+}
+
+.citation-list h2 {
+  font-size: 18px;
+  margin: 0 0 8px
+}
+
+.citation-list ul {
+  margin: 0;
+  padding-left: 20px
+}
+
+.citation-list li {
+  margin: 6px 0;
+  font-size: 14px
+}
+
+.citation-list a {
+  font-weight: 550;
+  text-underline-offset: 3px
+}
+
+.site-footer a[href="citation.html"],
+.site-footer a[href="index.html"] {
+  display: inline;
+  font: inherit
+}
+
+.citation-subheading {
+  margin-top: 16px !important
+}
+
+.citation-more {
+  margin: 14px 0 0
+}
+
+.citation-more a {
+  font-size: 12px;
+  font-weight: 600;
+  text-underline-offset: 3px
+}
+
+/* Refined glass panels and project cards */
+:root {
+  --r: 16px;
+  --line: rgba(25, 45, 56, .28);
+  --ease: cubic-bezier(.2, .8, .2, 1)
+}
+
+.site-header,
+.hero,
+.work-section,
+.about-section,
+.contact-section,
+.site-footer {
+  border-radius: 16px;
+  background: rgba(250, 253, 255, .78);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 28px rgba(18, 55, 75, .09), inset 0 1px rgba(255, 255, 255, .72);
+  transition: transform .24s var(--ease), box-shadow .24s var(--ease), border-color .24s var(--ease), background .24s var(--ease)
+}
+
+.site-header {
+  border-radius: 14px;
+  box-shadow: 0 5px 16px rgba(18, 55, 75, .12), inset 0 1px rgba(255, 255, 255, .8)
+}
+
+.hero,
+.about-section,
+.contact-section,
+.work-section {
+  padding: 18px 20px
+}
+
+.project-grid {
+  gap: 13px
+}
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  padding: 15px 16px;
+  min-height: 124px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, .94), rgba(238, 248, 252, .82));
+  border: 1px solid rgba(27, 61, 76, .22);
+  box-shadow: 0 4px 12px rgba(21, 54, 70, .07), inset 0 1px rgba(255, 255, 255, .9);
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s var(--ease), background .25s var(--ease)
+}
+
+.project-card:before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: linear-gradient(#31a7cf, #7bc7df);
+  opacity: .8
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: rgba(24, 130, 165, .55);
+  box-shadow: 0 12px 24px rgba(16, 66, 88, .16), inset 0 1px rgba(255, 255, 255, .95);
+  outline: none
+}
+
+.project-card-title {
+  font-size: 16px;
+  letter-spacing: -.015em;
+  margin-bottom: 7px
+}
+
+.project-card-summary {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #343f44
+}
+
+.tag {
+  border-radius: 99px;
+  border-color: rgba(40, 86, 104, .25);
+  background: rgba(255, 255, 255, .62);
+  padding: 3px 8px
+}
+
+.filter {
+  border-radius: 99px;
+  padding: 8px 13px;
+  border-color: rgba(25, 45, 56, .24);
+  background: rgba(255, 255, 255, .7);
+  transition: transform .18s ease, background .18s ease, box-shadow .18s ease
+}
+
+.filter:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(15, 54, 72, .12)
+}
+
+.filter.active {
+  background: #173b4b;
+  box-shadow: 0 3px 8px rgba(15, 54, 72, .2)
+}
+
+.button {
+  border-radius: 9px;
+  transition: transform .18s ease, box-shadow .18s ease
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .17)
+}
+
+input,
+textarea {
+  border-radius: 9px;
+  border-color: rgba(37, 61, 71, .28);
+  box-shadow: inset 0 1px 2px rgba(20, 43, 54, .04)
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid rgba(42, 156, 194, .42);
+  outline-offset: 1px
+}
+
+.citation-list h2 {
+  letter-spacing: -.02em
+}
+
+.citation-list li {
+  line-height: 1.55
+}
+
+.citation-list a:hover,
+.text-link:hover {
+  color: #087ca2
+}
+
+body.dark-mode .site-header,
+body.dark-mode .hero,
+body.dark-mode .work-section,
+body.dark-mode .about-section,
+body.dark-mode .contact-section,
+body.dark-mode .site-footer {
+  background: rgba(17, 29, 36, .84);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .2), inset 0 1px rgba(255, 255, 255, .06)
+}
+
+body.dark-mode .project-card {
+  background: linear-gradient(145deg, rgba(29, 44, 52, .96), rgba(20, 32, 39, .92));
+  border-color: rgba(159, 190, 203, .22);
+  box-shadow: 0 5px 16px rgba(0, 0, 0, .18), inset 0 1px rgba(255, 255, 255, .05)
+}
+
+body.dark-mode .project-card:hover,
+body.dark-mode .project-card:focus-visible {
+  border-color: rgba(98, 201, 232, .65);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, .3), 0 0 0 1px rgba(98, 201, 232, .12)
+}
+
+body.dark-mode .project-card-summary {
+  color: #c2d0d6
+}
+
+body.dark-mode .tag {
+  background: rgba(255, 255, 255, .05);
+  border-color: rgba(196, 218, 226, .22)
+}
+
+body.dark-mode .filter.active {
+  background: #d7eff6;
+  color: #14242b
+}
+
+body.dark-mode .citation-list a:hover,
+body.dark-mode .text-link:hover {
+  color: #76d7f5
+}
+
+@media(max-width:680px) {
+
+  .hero,
+  .work-section,
+  .about-section,
+  .contact-section {
+    padding: 14px
+  }
+
+  .project-card {
+    padding: 14px;
+    min-height: 116px
+  }
+}
